@@ -47,3 +47,12 @@ Launch dashboard:
 
 ## Project Goal
 Convert sales and inventory data into actionable insights to support better demand planning and inventory decisions.
+## 🚀 Live Dashboard
+
+Explore the deployed Project Foresight application:
+
+**[Open Project Foresight Dashboard](https://project-foresight-tharun.streamlit.app/)**
+
+## 💻 GitHub Repository
+
+[View Source Code on GitHub](https://github.com/tharungith/Project-Foresight)

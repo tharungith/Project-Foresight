@@ -212,3 +212,70 @@ An interactive dashboard was developed using Streamlit to present forecasting re
 #### Dashboard Technology
 
 The dashboard was built using Python, Streamlit, Pandas and Matplotlib.
+
+### 11. Future Demand Forecasting
+
+A recursive forecasting approach was implemented to predict demand for the next 30 days for all 50 SKUs.
+
+**Forecast Details**
+- Forecast period: January 1–30, 2026
+- Forecast horizon: 30 days
+- Products forecasted: 50 SKUs
+- Forecast records: 1,500
+- Forecast algorithm: XGBoost
+
+**Forecast Assumptions**
+- Future promotional activity was assumed to be zero.
+- Future holidays were assumed to be zero.
+- The latest available inventory snapshot was held constant.
+- Previous predicted sales values were used to generate subsequent lag features.
+
+### 12. Business Insights and Recommendations
+
+The project provides the following business insights:
+
+1. XGBoost performed better than the weekly-naive baseline.
+2. Historical rolling sales averages were important prediction features.
+3. Promotional activity had a substantial influence on model predictions.
+4. Nine SKUs were identified as high-risk inventory items.
+5. Inventory risk monitoring can help businesses prioritize replenishment decisions.
+
+**Recommendations**
+- Prioritize high-risk products for stock reviews.
+- Improve supplier and replenishment planning.
+- Monitor promotional activity when forecasting demand.
+- Review forecast performance regularly.
+- Update inventory information as new snapshots become available.
+
+### 13. Project Limitations and Future Enhancements
+
+**Current Limitations**
+- The dataset covers only 50 integrated SKUs.
+- The inventory data is available at monthly intervals.
+- Future promotions and holidays are assumed to be zero.
+- The 30-day recursive forecast has not been independently validated.
+- Model evaluation currently represents one-day-ahead predictions.
+
+**Future Enhancements**
+- Incorporate updated sales and inventory data.
+- Evaluate additional forecasting algorithms such as Random Forest, LightGBM and Prophet.
+- Validate multi-step forecasting performance.
+- Improve holiday and promotional demand forecasting.
+- Develop automated inventory replenishment recommendations.
+- Deploy the dashboard for wider business access.
+
+### 14. Conclusion
+
+Project Foresight demonstrates how data analytics and machine learning can support demand forecasting and inventory risk monitoring.
+
+The project successfully integrates sales, product, calendar and inventory information to generate demand predictions and identify potentially risky inventory items.
+
+The XGBoost model achieved a WAPE of 22.80%, compared with 31.83% for the baseline model.
+
+The Streamlit dashboard provides an interactive interface for exploring forecasts, monitoring inventory risks and reviewing model performance.
+
+Overall, Project Foresight establishes a foundation for more informed demand planning and inventory management decisions.
+
+---
+
+**End of Project Report**
